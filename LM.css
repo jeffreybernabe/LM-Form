@@ -74,7 +74,9 @@ input#choice_1_3_3 {display:none;}
 span.gfield-image-choice-wrapper-outer {
     display:flex;
     padding: 0;
-    background: #F8B705;
+    /*background: #F8B705;*/
+    background: linear-gradient(180deg, #F8B705 76.44%, #FBDB82 94.23%, rgba(255, 255, 255, 0.77) 100%);
+    /*background: var(--button-official, linear-gradient(180deg, #F8B705 76.44%, #FBDB82 94.23%, rgba(255, 255, 255, 0.77) 100%));*/
 }
 
 .gfield-choice-image-wrapper {
