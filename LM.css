@@ -124,7 +124,38 @@ label#label_1_5_2:hover {
     background: #f8b705;
 }
 
-label#label_1_6_0, label#label_1_6_1,
+
+.span-text2 {
+    color: #122340;
+    font-family: Lato;
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 400;
+    display: block;
+    line-height: normal;
+}
+
+label#label_1_6_0:hover .span-text2 {
+    color: #ffffff;
+    background: #f8b705;
+}
+
+label#label_1_6_0 {
+    color: #122340;
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    align-content: center;
+    margin-left: 0px;
+    font-family: Lato;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+
+label#label_1_6_1,
 label#label_1_6_2 {
     color: #122340;
     text-align: center;
@@ -137,7 +168,7 @@ label#label_1_6_2 {
     font-style: normal;
     font-weight: 700;
     line-height: normal;
-    transition: all 0.3s ease;
+    transition: color 0.3s ease, background 0.3s ease;
 }
 
 label#label_1_6_0:hover {
@@ -458,22 +489,6 @@ label#label_1_6_2 {
     font-size: 18px;
 }
 
-.span-text2 {
-    color: #122340;
-    font-family: Lato;
-    font-size: 13px;
-    font-style: normal;
-    font-weight: 400;
-    display: block;
-    line-height: normal;
-    transition: all 0.3s ease;
-}
-
-label#label_1_6_0:hover .span-text2 {
-    color: #ffffff;
-    background: #f8b705;
-
-}
 
 
 /*UPDATE 21/05/2025*/
