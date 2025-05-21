@@ -466,12 +466,13 @@ label#label_1_6_2 {
     font-weight: 400;
     display: block;
     line-height: normal;
+    transition: all 0.3s ease;
 }
 
 label#label_1_6_0:hover .span-text2 {
     color: #ffffff;
     background: #f8b705;
-    transition: all 0.3s ease;
+
 }
 
 
