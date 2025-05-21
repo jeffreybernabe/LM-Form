@@ -471,6 +471,7 @@ label#label_1_6_2 {
 label#label_1_6_0:hover .span-text2 {
     color: #ffffff;
     background: #f8b705;
+    transition: all 0.3s ease;
 }
 
 
