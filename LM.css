@@ -32,11 +32,10 @@ div#input_1_3 {
 
 label#label_1_3_0,label#label_1_3_1,label#label_1_3_2 {
     line-height: 1;
-    font-size: 18px;
+    font-size: 20px;
     color: #122340;
     font-weight: 400;
     font-family: lato;
-
 }
 
 @media screen and (max-width: 450px) {
