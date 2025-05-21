@@ -106,6 +106,7 @@ label#label_1_5_2 {
     font-style: normal;
     font-weight: 700;
     line-height: normal;
+    transition: all 0.3s ease;
 }
 
 label#label_1_5_0:hover {
@@ -136,6 +137,7 @@ label#label_1_6_2 {
     font-style: normal;
     font-weight: 700;
     line-height: normal;
+    transition: all 0.3s ease;
 }
 
 label#label_1_6_0:hover {
