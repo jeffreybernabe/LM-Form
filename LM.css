@@ -1,0 +1,496 @@
+div#gform_1_validation_container {
+    display: none;
+}
+
+.gform-page-footer.gform_page_footer.top_label {
+    justify-content: center;
+    text-align: center;
+    gap:20px;
+}
+
+.card-multi .gform-page-footer.gform_page_footer.top_label {
+    visibility: hidden!important;
+    justify-content: center;
+    height: 1px;
+}
+
+/*IMAGE CHOICE*/
+
+.card-multi span.gfield-image-choice-wrapper-inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 71%;
+}
+/*~~~~~~~~~~~~~+++++++~~~~~~~~~~~~~*/
+
+
+div#input_1_3 {
+    justify-content: center;
+    gap: 30px;
+}
+
+label#label_1_3_0,label#label_1_3_1,label#label_1_3_2 {
+    line-height: 1;
+    font-size: 18px;
+    color: #122340;
+    font-weight: 400;
+    font-family: lato;
+
+}
+
+@media screen and (max-width: 450px) {
+div#input_1_3 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr) !important;
+    transform: scale(0.8);
+    transform-origin: center;
+    }
+}
+
+legend.gfield_label.gform-field-label.gfield_label_before_complex {
+    font-size: 30px;
+    color: #FFFFFF;
+    line-height: 1;
+    font-weight: 700;
+    text-align: center;
+}
+
+div#gfield_description_1_3 {
+    text-align: center;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    font-family: lato;
+    margin-bottom: 20px;
+    font-style: italic;
+    font-size: 14px;
+}
+
+input#choice_1_3_0,
+input#choice_1_3_1,
+input#choice_1_3_2,
+input#choice_1_3_3 {display:none;}
+
+span.gfield-image-choice-wrapper-outer {
+    display:flex;
+    padding: 0;
+    background: #F8B705;
+}
+
+.gfield-choice-image-wrapper {
+    margin-block-end: 0px !important;
+}
+
+div#input_1_5 {
+    flex-direction: row;
+    justify-content: center;
+}
+
+div#input_1_6 {
+    flex-direction: row;
+    justify-content: center;
+}
+
+label#label_1_5_0,label#label_1_5_1,
+label#label_1_5_2 {
+    color: #122340;
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    align-content: center;
+    font-family: Lato;
+    margin-left: 0px;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+label#label_1_5_0:hover {
+    color: #ffffff;
+    background: #f8b705;
+}
+
+label#label_1_5_1:hover {
+    color: #ffffff;
+    background: #f8b705;
+}
+
+label#label_1_5_2:hover {
+    color: #ffffff;
+    background: #f8b705;
+}
+
+label#label_1_6_0, label#label_1_6_1,
+label#label_1_6_2 {
+    color: #122340;
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    align-content: center;
+    margin-left: 0px;
+    font-family: Lato;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+label#label_1_6_0:hover {
+    color: #ffffff;
+    background: #f8b705;
+}
+
+label#label_1_6_1:hover {
+    color: #ffffff;
+    background: #f8b705;
+}
+
+label#label_1_6_2:hover {
+    color: #ffffff;
+    background: #f8b705;
+}
+
+.gchoice.gchoice_1_5_0 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 272px;
+    padding: 0px;
+    height: 82px;
+    background: white;
+}
+
+.gchoice.gchoice_1_5_1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 272px;
+    padding: 0px;
+    height: 82px;
+    background: white;
+}
+
+.gchoice.gchoice_1_5_2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 272px;
+    padding: 0px;
+    height: 82px;
+    background: white;
+}
+
+.gchoice.gchoice_1_6_0 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 272px;
+    padding: 0px;
+    height: 82px;
+    background: white;
+}
+
+.gchoice.gchoice_1_6_1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 272px;
+    padding: 0px;
+    height: 82px;
+    background: white;
+}
+
+.gchoice.gchoice_1_6_2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 272px;
+    padding: 0px;
+    height: 82px;
+    background: white;
+}
+
+div#gfield_description_1_5 {
+    color: #FFFFFF;
+    font-style: italic;
+    font-size: 14px;
+    margin-bottom: 20px;
+    font-family: lato;
+    display: flex;
+    justify-content: center;
+}
+
+div#gfield_description_1_6 {
+    text-align: center;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    font-family: lato;
+    margin-bottom: 20px;
+    font-style: italic;
+    font-size: 14px;
+}
+
+div#gfield_description_1_10 {
+    text-align: center;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    font-family: lato;
+    margin-bottom: 20px;
+    font-style: italic;
+    font-size: 14px;
+}
+
+div#gfield_description_1_11 {
+    text-align: center;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    font-family: lato;
+    margin-bottom: 20px;
+    font-style: italic;
+    font-size: 14px;
+}
+
+div#gfield_description_1_12 {
+    text-align: center;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    font-family: lato;
+    margin-bottom: 20px;
+    font-style: italic;
+    font-size: 14px;
+}
+
+div#gfield_description_1_15 {
+    text-align: center;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    font-family: lato;
+    margin-bottom: 20px;
+    font-style: italic;
+    font-size: 14px;
+}
+
+div#gfield_description_1_18 {
+    text-align: center;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    font-family: lato;
+    margin-bottom: 20px;
+    font-style: italic;
+    font-size: 14px;
+}
+
+label.gfield_label.gform-field-label {
+    justify-content: center;
+    color: white;
+}
+
+.ginput_container.ginput_container_text {
+    justify-content: center;
+    display: flex;
+    text-align: center;
+}
+
+.ginput_container.ginput_container_phone {
+    justify-content: center;
+    display: flex;
+    text-align: center;
+}
+
+label.gfield_label.gform-field-label {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 0px;
+    text-transform: uppercase;
+}
+
+.ginput_container.ginput_container_email {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+input#input_1_10 {
+    width: 500px;
+    height: 48px;
+    font-size: 16px;
+    font-family: 'Lato';
+    
+}
+
+input#input_1_11 {
+    width: 500px;
+    height: 48px;
+    font-size: 16px;
+    font-family: 'Lato';
+   
+}
+
+input#input_1_12 {
+    width: 500px;
+    height: 48px;
+    font-size: 16px;
+    font-family: 'Lato';
+/*    color: rgba(18, 35, 64, 0.44);*/
+}
+
+input#input_1_15 {
+    width: 500px;
+    height: 48px;
+    font-size: 16px;
+    font-family: 'Lato';
+}
+
+input#input_1_18 {
+    width: 500px;
+    height: 48px;
+    font-size: 16px;
+    font-family: 'Lato';
+}
+
+input#choice_1_5_0, input#choice_1_5_1, input#choice_1_5_2 {
+    display: none;
+}
+
+input#choice_1_6_0, input#choice_1_6_1, input#choice_1_6_2 {
+    display: none;
+}
+
+p.gform_required_legend {
+    display: none;
+}
+
+input#gform_previous_button_1_7, input#gform_previous_button_1_8, input#gform_previous_button_1_16,
+input#gform_previous_button_1_9, input#gform_previous_button_1_13, input#gform_previous_button_1_14,
+input#gform_previous_button_1 {
+    color: #F8B705;
+    background: #000000;
+    border-radius: 4px;
+    border: 2px solid;
+    text-transform: uppercase;
+    font-size: 16px;
+    font-weight: 700;
+    font-family: lato;
+    padding: 18px 32px;
+}
+
+input#gform_previous_button_1_7:hover, input#gform_previous_button_1_8:hover, input#gform_previous_button_1_16:hover,
+input#gform_previous_button_1_9:hover, input#gform_previous_button_1_13:hover, input#gform_previous_button_1_14:hover,
+input#gform_previous_button_1:hover {
+    color: #000000;
+    background: #F8B705;
+    border: 2px solid;
+}
+
+input#gform_next_button_1_7, input#gform_next_button_1_8, input#gform_next_button_1_16,
+input#gform_next_button_1_9, input#gform_next_button_1_13, input#gform_next_button_1_14
+{
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #000000;
+    background: #F8B705;
+    font-family: lato;
+    padding: 18px 32px;
+}
+
+input#gform_next_button_1_7:hover, input#gform_next_button_1_8:hover, input#gform_next_button_1_16:hover,
+input#gform_next_button_1_9:hover, input#gform_next_button_1_13:hover, input#gform_next_button_1_14:hover
+{
+    color: #F8B705;
+    background: #000000;
+    border: 2px solid;
+}
+
+input#gform_submit_button_1 {
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #000000;
+    background: #F8B705;
+    font-family: lato;
+    padding: 18px 32px;
+}
+
+div#validation_message_1_18, div#validation_message_1_12, div#validation_message_1_15,
+div#validation_message_1_11, div#validation_message_1_10, div#validation_message_1_9,
+div#validation_message_1_8, div#validation_message_1_7, div#validation_message_1_6,
+div#validation_message_1_5, div#validation_message_1_4 {
+    text-align: center;
+    font-family: Lato;
+    text-transform: capitalize;
+}
+
+@media screen and (max-width: 450px) {
+    div#input_1_6 {
+    display: grid;
+    }
+
+    div#input_1_5 {
+    display: grid;
+    }
+
+label#label_1_5_0,label#label_1_5_1,
+label#label_1_5_2 {
+    font-size: 16px;
+    }
+
+label#label_1_6_0, label#label_1_6_1,
+label#label_1_6_2 {
+    font-size: 16px;
+    }
+}
+
+.span-text {
+    text-decoration: underline;
+    font-size: 18px;
+}
+
+.span-text2 {
+    color: #122340;
+    font-family: Lato;
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 400;
+    display: block;
+    line-height: normal;
+}
+
+label#label_1_6_0:hover .span-text2 {
+    color: #ffffff;
+    background: #f8b705;
+}
+
+
+/*UPDATE 21/05/2025*/
+
+/* Make the radio field container flexible */
+.card-multi .gfield_radio {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px; /* spacing between buttons */
+}
+
+/* Remove fixed inline-block behavior */
+.card-multi .gfield_radio .gchoice {
+  display: flex !important;
+  flex: 1 1 292px; /* allows for flexible sizing */
+  max-width: 292px;
+  width: 100%;
+}
+
+/* Ensure the inner button fills the parent */
+.card-multi .gfield-image-choice-wrapper-outer {
+  width: 100%;
+  flex-grow: 1;
+  height: 82px;
+}
