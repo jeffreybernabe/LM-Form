@@ -109,19 +109,21 @@ label#label_1_5_2 {
     transition: all 0.3s ease;
 }
 
+@media (hover: hover) and (pointer: fine) {
 label#label_1_5_0:hover {
     color: #ffffff;
     background: #f8b705;
-}
+    }
 
 label#label_1_5_1:hover {
     color: #ffffff;
     background: #f8b705;
-}
+    }
 
 label#label_1_5_2:hover {
     color: #ffffff;
     background: #f8b705;
+    }
 }
 
 label#label_1_6_0 {
@@ -155,19 +157,21 @@ label#label_1_6_2 {
     transition: color 0.3s ease, background 0.3s ease;
 }
 
+@media (hover: hover) and (pointer: fine) {
 label#label_1_6_0:hover {
     color: #ffffff;
     background: #f8b705;
-}
+    }
 
 label#label_1_6_1:hover {
     color: #ffffff;
     background: #f8b705;
-}
+    }
 
 label#label_1_6_2:hover {
     color: #ffffff;
     background: #f8b705;
+    }
 }
 
 .span-text2 {
@@ -185,9 +189,12 @@ label#label_1_6_2:hover {
     will-change: color, background;
 }
 
-label#label_1_6_0:hover .span-text2 {
+@media (hover: hover) and (pointer: fine) {
+    label#label_1_6_0:hover .span-text2 {
     color: #ffffff;
+    }
 }
+
 
 .gchoice.gchoice_1_5_0 {
     display: flex;
@@ -486,7 +493,7 @@ label#label_1_6_2 {
 
 .span-text {
     text-decoration: underline;
-    font-size: 18px;
+    font-size: 20px;
     color: #122340;
     font-family: Lato;
     font-style: normal;
@@ -509,11 +516,10 @@ label#label_1_6_2 {
   gap: 20px; /* spacing between buttons */
 }
 
-/* Remove fixed inline-block behavior */
 .card-multi .gfield_radio .gchoice {
   display: flex !important;
   flex: 1 1 292px; /* allows for flexible sizing */
-  max-width: 292px;
+  max-width: 307px;
   width: 100%;
   border-radius: 4px;
   background-color: #F8B705;
@@ -525,4 +531,8 @@ label#label_1_6_2 {
   flex-grow: 1;
   height: 82px;
   border-radius: 4px;
+}
+
+@media screen and (max-width: 450px) {
+    .card-multi .gfield_radio .gchoice {max-width: 100%;}
 }
