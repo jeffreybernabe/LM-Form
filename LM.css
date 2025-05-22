@@ -505,6 +505,8 @@ label#label_1_6_2 {
   flex: 1 1 292px; /* allows for flexible sizing */
   max-width: 292px;
   width: 100%;
+  border-radius: 4px;
+  background-color: #F8B705;
 }
 
 /* Ensure the inner button fills the parent */
@@ -512,4 +514,5 @@ label#label_1_6_2 {
   width: 100%;
   flex-grow: 1;
   height: 82px;
+  border-radius: 4px;
 }
