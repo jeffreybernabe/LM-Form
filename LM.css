@@ -123,6 +123,11 @@ label#label_1_5_2:hover {
     color: #ffffff;
     background: #f8b705;
     }
+
+span.gfield-image-choice-wrapper-outer:hover {
+  background: linear-gradient(180deg, #FFD000 76.44%, #FFE599 94.23%, rgba(255, 255, 255, 0.85) 100%);
+    }
+
 }
 
 label#label_1_6_0 {
