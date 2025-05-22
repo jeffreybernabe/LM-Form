@@ -41,8 +41,8 @@ label#label_1_3_0,label#label_1_3_1,label#label_1_3_2 {
 @media screen and (max-width: 450px) {
 div#input_1_3 {
     display: grid;
-    grid-template-columns: repeat(2, 1fr) !important;
-    transform: scale(0.8);
+    grid-template-columns: repeat(1, 1fr) !important;
+    transform: scale(1);
     transform-origin: center;
     }
 }
@@ -123,7 +123,6 @@ label#label_1_5_2:hover {
     color: #ffffff;
     background: #f8b705;
 }
-
 
 label#label_1_6_0 {
     color: #122340;
@@ -488,6 +487,17 @@ label#label_1_6_2 {
 .span-text {
     text-decoration: underline;
     font-size: 18px;
+    color: #122340;
+    font-family: Lato;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-decoration-line: underline;
+    text-decoration-style: solid;
+    text-decoration-skip-ink: auto;
+    text-decoration-thickness: auto;
+    text-underline-offset: auto;
+    text-underline-position: from-font;
 }
 
 /*UPDATE 21/05/2025*/
