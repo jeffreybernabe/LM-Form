@@ -74,7 +74,6 @@ input#choice_1_3_3 {display:none;}
 span.gfield-image-choice-wrapper-outer {
     display:flex;
     padding: 0;
-    /*background: #F8B705;*/
     background: linear-gradient(180deg, #F8B705 76.44%, #FBDB82 94.23%, rgba(255, 255, 255, 0.77) 100%);
     box-shadow: 0px -1px 3.5px 3px rgba(0, 0, 0, 0.25) inset;
 }
@@ -427,7 +426,7 @@ input#gform_previous_button_1 {
 input#gform_previous_button_1_7:hover, input#gform_previous_button_1_8:hover, input#gform_previous_button_1_16:hover,
 input#gform_previous_button_1_9:hover, input#gform_previous_button_1_13:hover, input#gform_previous_button_1_14:hover,
 input#gform_previous_button_1:hover {
-    color: #000000;
+    color: #122340;
     background: #F8B705;
     border: 2px solid;
 }
@@ -438,7 +437,7 @@ input#gform_next_button_1_9, input#gform_next_button_1_13, input#gform_next_butt
     font-size: 16px;
     font-weight: 700;
     text-transform: uppercase;
-    color: #000000;
+    color: #122340;
     background: #F8B705;
     font-family: lato;
     padding: 18px 32px;
@@ -456,7 +455,7 @@ input#gform_submit_button_1 {
     font-size: 16px;
     font-weight: 700;
     text-transform: uppercase;
-    color: #000000;
+    color: #122340;
     background: #F8B705;
     font-family: lato;
     padding: 18px 32px;
@@ -509,23 +508,21 @@ label#label_1_6_2 {
 
 /*UPDATE 21/05/2025*/
 
-/* Make the radio field container flexible */
 .card-multi .gfield_radio {
   display: flex;
   flex-wrap: wrap;
-  gap: 20px; /* spacing between buttons */
+  gap: 20px;
 }
 
 .card-multi .gfield_radio .gchoice {
   display: flex !important;
-  flex: 1 1 292px; /* allows for flexible sizing */
+  flex: 1 1 292px;
   max-width: 307px;
   width: 100%;
   border-radius: 4px;
   background-color: #F8B705;
 }
 
-/* Ensure the inner button fills the parent */
 .card-multi .gfield-image-choice-wrapper-outer {
   width: 100%;
   flex-grow: 1;
