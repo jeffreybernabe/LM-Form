@@ -76,7 +76,7 @@ span.gfield-image-choice-wrapper-outer {
     padding: 0;
     /*background: #F8B705;*/
     background: linear-gradient(180deg, #F8B705 76.44%, #FBDB82 94.23%, rgba(255, 255, 255, 0.77) 100%);
-    /*background: var(--button-official, linear-gradient(180deg, #F8B705 76.44%, #FBDB82 94.23%, rgba(255, 255, 255, 0.77) 100%));*/
+    box-shadow: 0px -1px 3.5px 3px rgba(0, 0, 0, 0.25) inset;
 }
 
 .gfield-choice-image-wrapper {
@@ -362,7 +362,6 @@ input#input_1_10 {
     height: 48px;
     font-size: 16px;
     font-family: 'Lato';
-    
 }
 
 input#input_1_11 {
@@ -370,7 +369,6 @@ input#input_1_11 {
     height: 48px;
     font-size: 16px;
     font-family: 'Lato';
-   
 }
 
 input#input_1_12 {
@@ -378,7 +376,6 @@ input#input_1_12 {
     height: 48px;
     font-size: 16px;
     font-family: 'Lato';
-/*    color: rgba(18, 35, 64, 0.44);*/
 }
 
 input#input_1_15 {
