@@ -76,6 +76,7 @@ input#choice_1_3_3 {display:none;}
 span.gfield-image-choice-wrapper-outer {
     display:flex;
     padding: 0;
+    transition: all 0.3s ease;
     background: linear-gradient(180deg, #F8B705 76.44%, #FBDB82 94.23%, rgba(255, 255, 255, 0.77) 100%);
     box-shadow: 0px -1px 3.5px 3px rgba(0, 0, 0, 0.25) inset;
 }
