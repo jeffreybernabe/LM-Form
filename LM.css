@@ -567,12 +567,13 @@ span.gfield_required.gfield_required_asterisk {
 }
 
 @media screen and (max-width: 450px) {
-    
+
     legend.gfield_label.gform-field-label.gfield_label_before_complex {
         color: #FFF;
         text-align: center;
         font-family: "Markazi Text";
         font-size: 26px;
         line-height: 25px;
+        margin-bottom: 0px;
     }
 }
