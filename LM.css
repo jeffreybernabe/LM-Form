@@ -568,3 +568,8 @@ label#label_1_6_2 {
 @media screen and (max-width: 450px) {
     .card-multi .gfield_radio .gchoice {max-width: 100%;}
 }
+
+/*Asterisk*/
+span.gfield_required.gfield_required_asterisk {
+    display: none;
+}
