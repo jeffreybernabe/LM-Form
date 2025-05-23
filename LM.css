@@ -108,6 +108,7 @@ label#label_1_5_2 {
     font-weight: 700;
     line-height: normal;
     transition: all 0.3s ease;
+    box-shadow: 0px -1px 3.5px 3px rgba(0, 0, 0, 0.25) inset;
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -148,6 +149,7 @@ label#label_1_6_0 {
     font-weight: 700;
     line-height: normal;
     transition: color 0.3s ease, background 0.3s ease;
+    box-shadow: 0px -1px 3.5px 3px rgba(0, 0, 0, 0.25) inset;
 }
 
 label#label_1_6_1,
@@ -164,6 +166,7 @@ label#label_1_6_2 {
     font-weight: 700;
     line-height: normal;
     transition: color 0.3s ease, background 0.3s ease;
+    box-shadow: 0px -1px 3.5px 3px rgba(0, 0, 0, 0.25) inset;
 }
 
 @media (hover: hover) and (pointer: fine) {
