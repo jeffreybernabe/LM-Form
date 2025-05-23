@@ -45,13 +45,23 @@ div#input_1_3 {
     transform: scale(1);
     transform-origin: center;
     }
+
+    legend.gfield_label.gform-field-label.gfield_label_before_complex {
+        color: #FFF;
+        text-align: center;
+        font-family: "Markazi Text";
+        font-size: 26px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 25px;
+    }
 }
 
 legend.gfield_label.gform-field-label.gfield_label_before_complex {
     font-size: 30px;
+    font-family: "Markazi Text";
     color: #FFFFFF;
     line-height: 1;
-    font-weight: 700;
     text-align: center;
 }
 
