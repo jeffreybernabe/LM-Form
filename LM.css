@@ -45,16 +45,6 @@ div#input_1_3 {
     transform: scale(1);
     transform-origin: center;
     }
-
-    legend.gfield_label.gform-field-label.gfield_label_before_complex {
-        color: #FFF;
-        text-align: center;
-        font-family: "Markazi Text";
-        font-size: 26px;
-        font-style: normal;
-        font-weight: 700;
-        line-height: 25px;
-    }
 }
 
 legend.gfield_label.gform-field-label.gfield_label_before_complex {
@@ -63,6 +53,8 @@ legend.gfield_label.gform-field-label.gfield_label_before_complex {
     color: #FFFFFF;
     line-height: 1;
     text-align: center;
+    font-style: normal;
+    font-weight: 700;
 }
 
 div#gfield_description_1_3 {
@@ -572,4 +564,15 @@ label#label_1_6_2 {
 /*Asterisk*/
 span.gfield_required.gfield_required_asterisk {
     display: none;
+}
+
+@media screen and (max-width: 450px) {
+    
+    legend.gfield_label.gform-field-label.gfield_label_before_complex {
+        color: #FFF;
+        text-align: center;
+        font-family: "Markazi Text";
+        font-size: 26px;
+        line-height: 25px;
+    }
 }
