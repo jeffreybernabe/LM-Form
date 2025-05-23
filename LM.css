@@ -85,11 +85,13 @@ span.gfield-image-choice-wrapper-outer {
 div#input_1_5 {
     flex-direction: row;
     justify-content: center;
+    gap:30px
 }
 
 div#input_1_6 {
     flex-direction: row;
     justify-content: center;
+    gap:30px;
 }
 
 label#label_1_5_0,label#label_1_5_1,
@@ -112,16 +114,19 @@ label#label_1_5_2 {
 label#label_1_5_0:hover {
     color: #ffffff;
     background: #f8b705;
+    border-radius: 4px;
     }
 
 label#label_1_5_1:hover {
     color: #ffffff;
     background: #f8b705;
+    border-radius: 4px;
     }
 
 label#label_1_5_2:hover {
     color: #ffffff;
     background: #f8b705;
+    border-radius: 4px;
     }
 
 span.gfield-image-choice-wrapper-outer:hover {
@@ -165,16 +170,19 @@ label#label_1_6_2 {
 label#label_1_6_0:hover {
     color: #ffffff;
     background: #f8b705;
+    border-radius: 4px;
     }
 
 label#label_1_6_1:hover {
     color: #ffffff;
     background: #f8b705;
+    border-radius: 4px;
     }
 
 label#label_1_6_2:hover {
     color: #ffffff;
     background: #f8b705;
+    border-radius: 4px;
     }
 }
 
