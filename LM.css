@@ -137,7 +137,6 @@ label#label_1_5_2:hover {
 span.gfield-image-choice-wrapper-outer:hover {
   background: linear-gradient(180deg, #FFD000 76.44%, #FFE599 94.23%, rgba(255, 255, 255, 0.85) 100%);
     }
-
 }
 
 label#label_1_6_0 {
@@ -509,12 +508,12 @@ div#validation_message_1_5, div#validation_message_1_4 {
 
 label#label_1_5_0,label#label_1_5_1,
 label#label_1_5_2 {
-    font-size: 16px;
+    font-size: 20px;
     }
 
 label#label_1_6_0, label#label_1_6_1,
 label#label_1_6_2 {
-    font-size: 16px;
+    font-size: 20px;
     }
 }
 
@@ -577,4 +576,21 @@ span.gfield_required.gfield_required_asterisk {
         line-height: 25px;
         margin-bottom: 0px;
     }
+}
+
+
+.gfield_choice label {
+  position: relative;
+}
+
+
+.gfield_choice input[type="radio"]:checked + label::after,
+.gfield_choice input[type="checkbox"]:checked + label::after {
+  position: absolute;
+  content: '✔'; /* or your preferred symbol */
+  background: #fff;
+  color: #000;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 20px;
 }
