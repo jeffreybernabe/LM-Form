@@ -76,6 +76,7 @@ input#choice_1_3_3 {display:none;}
 span.gfield-image-choice-wrapper-outer {
     display:flex;
     padding: 0;
+    cursor: pointer;
     transition: all 0.3s ease;
     background: linear-gradient(180deg, #F8B705 76.44%, #FBDB82 94.23%, rgba(255, 255, 255, 0.77) 100%);
     box-shadow: 0px -1px 3.5px 3px rgba(0, 0, 0, 0.25) inset;
@@ -108,6 +109,7 @@ label#label_1_5_2 {
     font-family: Lato;
     margin-left: 0px;
     font-size: 20px;
+    cursor: pointer;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
@@ -151,6 +153,7 @@ label#label_1_6_0 {
     font-family: Lato;
     font-size: 20px;
     font-style: normal;
+    cursor: pointer;
     font-weight: 700;
     line-height: normal;
     transition: color 0.3s ease, background 0.3s ease;
@@ -167,6 +170,7 @@ label#label_1_6_2 {
     align-content: center;
     margin-left: 0px;
     font-family: Lato;
+    cursor: pointer;
     font-size: 20px;
     font-style: normal;
     font-weight: 700;
@@ -583,11 +587,9 @@ span.gfield_required.gfield_required_asterisk {
     }
 }
 
-
 .gfield_choice label {
   position: relative;
 }
-
 
 .gfield_choice input[type="radio"]:checked + label::after,
 .gfield_choice input[type="checkbox"]:checked + label::after {
