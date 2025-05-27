@@ -38,7 +38,7 @@ label#label_1_3_0,label#label_1_3_1,label#label_1_3_2 {
     font-family: lato;
 }
 
-@media screen and (max-width: 450px) {
+@media screen and (max-width: 480px) {
 div#input_1_3 {
     display: grid;
     grid-template-columns: repeat(1, 1fr) !important;
@@ -291,6 +291,7 @@ div#gfield_description_1_5 {
     color: #FFFFFF;
     font-style: italic;
     font-size: 14px;
+    text-align: center;
     margin-bottom: 20px;
     font-family: lato;
     display: flex;
@@ -502,7 +503,7 @@ div#validation_message_1_5, div#validation_message_1_4 {
     text-transform: capitalize;
 }
 
-@media screen and (max-width: 450px) {
+@media screen and (max-width: 480px) {
     div#input_1_6 {
     display: grid;
     }
@@ -562,7 +563,7 @@ label#label_1_6_2 {
   border-radius: 4px;
 }
 
-@media screen and (max-width: 450px) {
+@media screen and (max-width: 480px) {
     .card-multi .gfield_radio .gchoice {max-width: 100%;}
 }
 
@@ -571,7 +572,7 @@ span.gfield_required.gfield_required_asterisk {
     display: none;
 }
 
-@media screen and (max-width: 450px) {
+@media screen and (max-width: 480px) {
 
     legend.gfield_label.gform-field-label.gfield_label_before_complex {
         color: #FFF;
