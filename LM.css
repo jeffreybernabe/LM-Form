@@ -20,7 +20,7 @@ div#gform_1_validation_container {
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 71%;
+    width: 68%;
 }
 /*~~~~~~~~~~~~~+++++++~~~~~~~~~~~~~*/
 
@@ -136,6 +136,7 @@ label#label_1_5_2:hover {
 
 span.gfield-image-choice-wrapper-outer:hover {
   background: linear-gradient(180deg, #FFD000 76.44%, #FFE599 94.23%, rgba(255, 255, 255, 0.85) 100%);
+  box-shadow: none;
     }
 }
 
@@ -575,6 +576,10 @@ span.gfield_required.gfield_required_asterisk {
         font-size: 26px;
         line-height: 25px;
         margin-bottom: 0px;
+    }
+
+    .card-multi span.gfield-image-choice-wrapper-inner {
+        width: 71%;
     }
 }
 
