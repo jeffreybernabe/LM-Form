@@ -22,8 +22,6 @@ div#gform_1_validation_container {
     align-items: center;
     width: 68%;
 }
-/*~~~~~~~~~~~~~+++++++~~~~~~~~~~~~~*/
-
 
 div#input_1_3 {
     justify-content: center;
@@ -55,6 +53,7 @@ legend.gfield_label.gform-field-label.gfield_label_before_complex {
     text-align: center;
     font-style: normal;
     font-weight: 700;
+    margin-bottom: 0px;
 }
 
 div#gfield_description_1_3 {
