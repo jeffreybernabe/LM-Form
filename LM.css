@@ -602,3 +602,8 @@ span.gfield_required.gfield_required_asterisk {
   text-align: center;
   line-height: 20px;
 }
+
+input::placeholder,
+textarea::placeholder {
+  color: rgba(18, 35, 64, 0.44);
+}
