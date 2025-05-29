@@ -136,8 +136,19 @@ label#label_1_5_2:hover {
     }
 
 span.gfield-image-choice-wrapper-outer:hover {
-  background: linear-gradient(180deg, #FFD000 76.44%, #FFE599 94.23%, rgba(255, 255, 255, 0.85) 100%);
+  /*background: linear-gradient(180deg, #FFD000 76.44%, #FFE599 94.23%, rgba(255, 255, 255, 0.85) 100%);*/
+  background: linear-gradient(180deg, #D4A200 0%, #B8860B 100%);
   box-shadow: none;
+    }
+
+span.gfield-image-choice-wrapper-outer:hover label#label_1_3_0,
+span.gfield-image-choice-wrapper-outer:hover label#label_1_3_0 span.span-text {
+    color: #FFFFFF;
+}
+
+span.gfield-image-choice-wrapper-outer:hover label#label_1_3_1,
+span.gfield-image-choice-wrapper-outer:hover label#label_1_3_1 span.span-text {
+    color: #FFFFFF;
     }
 }
 
